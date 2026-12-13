@@ -1,7 +1,7 @@
 {
   "name": "犹格索托斯的庭院·存档守护同步",
   "icon": "icon.png",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "《犹格索托斯的庭院》穿戴端防崩坏存档同步、CRC32完整性校验、10版本时光机回滚与PC存档互转插件。免责声明：非官方同人配套工具，原IP及素材版权归 Bone Nail（骨钉工作室）所有，与 AstroBox、小米及其他设备厂商无关，严禁商用，权利人如有异议即刻配合下架。",
   "author": "Luckywszl",
   "website": "https://www.luckywszl.top",
